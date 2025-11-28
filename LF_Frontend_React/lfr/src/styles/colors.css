@@ -1,0 +1,21 @@
+:root {
+  /* Primary Reds */
+  --color-primary: #b30000;
+  --color-text-body: #da0505;
+  --color-hover: #800000;
+  --color-error: #ba2121;
+
+  /* Neutrals */
+  --color-bg-base: #ffffff;
+  --color-bg-card: #f9f9f9;
+  --color-border: #ddd;
+  --color-border-light: #ccc;
+  --color-text-neutral: #333;
+  --color-text-subtle: #666;
+  --color-text-footer: #0b0a0a;
+
+  /* Success */
+  --color-success-bg: #d4edda;
+  --color-success-text: #155724;
+  --color-success-border: #c3e6cb;
+}
